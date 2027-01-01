@@ -1,6 +1,6 @@
-# 🔤 Day 3 — Strings in JavaScript
+# 🔤 Day 03 — Strings in JavaScript
 
-![Day](https://img.shields.io/badge/Day-3%20of%2060-blue)
+![Day](https://img.shields.io/badge/Day-03%20of%2060-blue)
 ![Language](https://img.shields.io/badge/Language-JavaScript-yellow)
 ![Level](https://img.shields.io/badge/Level-Beginner-green)
 ![Licence](https://img.shields.io/badge/Licence-MIT-lightgrey)
